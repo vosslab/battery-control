@@ -6181,3 +6181,12 @@ hour_start,season,comed_price,comed_price_median,comed_cutoff,start_soc,end_soc,
 2026-12-14 11:00,winter,2.9,3.0,6.5,68,68,0.480,0.320,0.720,0.000,0.000,below_cutoff,self_consumption,100,29,False
 2026-12-14 12:00,winter,2.9,3.0,6.7,68,68,3.920,0.330,4.160,0.000,0.000,below_cutoff,self_consumption,100,30,False
 2026-12-14 12:00,winter,2.9,3.0,6.7,68,68,4.030,0.330,4.280,0.000,0.000,below_cutoff,self_consumption,100,30,False
+2026-12-14 13:00,winter,2.9,3.0,6.5,68,68,8.470,0.340,8.720,0.000,0.000,STARTUP,self_consumption,100,0,False
+2026-12-14 13:00,winter,3.9,3.0,6.5,68,68,7.750,0.350,8.010,0.000,0.000,below_cutoff,self_consumption,100,29,False
+2026-12-14 13:00,winter,3.9,3.0,6.5,68,68,3.690,0.140,3.790,0.000,0.000,below_cutoff,self_consumption,100,15,False
+2026-12-14 14:00,winter,4.0,3.0,6.0,68,68,7.560,0.270,7.740,0.000,0.000,below_cutoff,self_consumption,100,29,False
+2026-12-14 14:00,winter,4.0,3.0,6.0,68,68,7.690,0.270,7.880,0.000,0.000,below_cutoff,self_consumption,100,30,False
+2026-12-14 15:00,winter,35.6,3.0,5.8,68,64,7.290,0.080,8.010,0.000,0.800,above_cutoff,self_consumption,25,29,False
+2026-12-14 15:00,winter,35.6,3.0,5.8,68,64,7.410,0.080,8.150,0.000,0.800,above_cutoff,self_consumption,25,30,False
+2026-12-14 16:00,winter,7.2,3.0,5.6,64,63,3.850,0.000,3.980,0.000,0.200,above_cutoff,self_consumption,65,29,False
+2026-12-14 16:00,winter,7.2,3.0,5.6,64,63,4.120,0.000,4.290,0.000,0.200,above_cutoff,self_consumption,65,30,False
