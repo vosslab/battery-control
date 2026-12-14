@@ -587,11 +587,14 @@ def main() -> None:
 	# save state
 	control_state.save()
 	# print summary line for cron log
-	_print_summary(result.state.value, "Self-consumption", result.soc_floor, result.reason, dry_run)
+	_print_summary(result.state.value, "Self-consumption", result.soc_floor, result.reason, dry_run, battery_soc)
 
 
 #============================================
-def _print_summary(action: str, mode_name: str, reserve_soc: int, reason: str, dry_run: bool) -> None:
+def _print_summary(
+	action: str, mode_name: str, reserve_soc: int, reason: str, dry_run: bool,
+	battery_soc: int | None = None,
+) -> None:
 	"""
 	Print a one-line summary suitable for cron logs.
 
@@ -601,10 +604,12 @@ def _print_summary(action: str, mode_name: str, reserve_soc: int, reason: str, d
 		reserve_soc: Reserve SoC percentage.
 		reason: Decision reason.
 		dry_run: Whether in dry-run mode.
+		battery_soc: Current battery SoC, or None when unavailable.
 	"""
 	run_tag = "[DRY]" if dry_run else "[LIVE]"
 	now_str = datetime.datetime.now().strftime("%Y-%m-%d %H:%M")
-	print(f"{run_tag} {now_str} {action} | Mode: {mode_name} | reserve {reserve_soc}% | {reason}")
+	soc_text = f"{battery_soc}%" if battery_soc is not None else "unavailable"
+	print(f"{run_tag} {now_str} {action} | SoC: {soc_text} | Mode: {mode_name} | reserve {reserve_soc}% | {reason}")
 
 
 #============================================

@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-14
+
+### Behavior or Interface Changes
+
+- Show the current battery SoC in each terminal summary, including tmux; show
+  it as unavailable when a cycle cannot fetch the required data.
+
 ## 2026-10-15
 
 ### Fixes and Maintenance
